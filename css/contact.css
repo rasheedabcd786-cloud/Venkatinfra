@@ -1,0 +1,513 @@
+
+/* --- 1. HERO BANNER --- */
+.contact-hero-banner {
+  position: relative;
+  min-height: 520px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  background-image: 
+    linear-gradient(
+      105deg,
+      rgba(20, 24, 30, 0.88) 0%,
+      rgba(20, 24, 30, 0.65) 50%,
+      rgba(20, 24, 30, 0.4) 100%
+    ),
+    url('../assets/images/MBR.jpg');
+  background-size: cover;
+  background-position: center 30%;
+  background-repeat: no-repeat;
+  padding: 160px 0 100px;
+  box-sizing: border-box;
+}
+
+.contact-hero-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  z-index: 2;
+}
+
+.contact-hero-title {
+  font-family: var(--font-body);
+  font-size: clamp(2.4rem, 4.2vw, 3.4rem);
+  font-weight: 700;
+  color: #FFFFFF;
+  line-height: 1.15;
+  margin-bottom: 8px;
+  letter-spacing: -0.5px;
+}
+
+.contact-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.88rem;
+  color: rgba(255, 255, 255, 0.7);
+  font-weight: 400;
+}
+
+.contact-breadcrumb a {
+  color: rgba(255, 255, 255, 0.85);
+  transition: color 0.2s ease;
+}
+
+.contact-breadcrumb a:hover {
+  color: #FFFFFF;
+}
+
+.contact-breadcrumb .bc-sep {
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.5);
+  line-height: 1;
+}
+
+.contact-breadcrumb .bc-active {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+/* --- 2. THREE FLOATING CONTACT INFO CARDS --- */
+.contact-info-cards-section {
+  position: relative;
+  margin-top: -35px; /* Moved down with more natural overlap */
+  z-index: 5;
+  padding-bottom: 40px;
+}
+
+.contact-info-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+.contact-info-card {
+  background: #FFFFFF;
+  border-radius: 6px;
+  padding: 34px 22px 30px; /* Reduced card height/side padding */
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06), 0 2px 6px rgba(0, 0, 0, 0.02);
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.contact-info-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.1);
+}
+
+.contact-icon-wrap {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+  color: #BA8B68; /* Warm bronze / copper contour tone matching reference */
+}
+
+.contact-icon-wrap svg {
+  width: 36px;
+  height: 36px;
+}
+
+.info-card-title {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #1F242B;
+  margin-bottom: 8px;
+  line-height: 1.3;
+}
+
+.info-card-text {
+  font-family: var(--font-body);
+  font-size: 0.84rem;
+  color: #7A828E;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* --- 3. TWO-COLUMN SPLIT: MAP + GET IN TOUCH FORM --- */
+.contact-form-map-section {
+  padding: 50px 0 120px;
+  background-color: #FFFFFF;
+}
+
+.contact-split-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.05fr;
+  gap: 65px;
+  align-items: stretch;
+}
+
+/* Map Card */
+.map-wrapper-card {
+  position: relative;
+  width: 100%;
+  min-height: 460px;
+  height: 100%;
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+  border: 1px solid #ECECEC;
+}
+
+.map-wrapper-card iframe {
+  width: 100%;
+  height: 100%;
+  min-height: 460px;
+  border: none;
+  display: block;
+}
+
+/* Get in Touch Form Column */
+.touch-form-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.touch-intro {
+  margin-bottom: 28px;
+}
+
+.touch-tagline {
+  font-family: var(--font-body);
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #BA8B68; /* Warm bronze */
+  letter-spacing: 0.5px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.touch-tagline::before {
+  content: "";
+  display: inline-block;
+  width: 18px;
+  height: 2px;
+  background-color: #BA8B68;
+}
+
+.touch-heading {
+  font-family: var(--font-body);
+  font-size: clamp(2rem, 3.2vw, 2.7rem);
+  font-weight: 700;
+  color: #1A1A1A;
+  letter-spacing: -0.5px;
+  line-height: 1.2;
+}
+
+/* Form Layout */
+.touch-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form-row-2col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.input-block {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Soft light-grey background inputs with smooth borders matching the reference */
+.touch-input,
+.touch-textarea {
+  width: 100%;
+  background-color: #F5F6F8;
+  border: 1px solid transparent;
+  border-radius: 3px;
+  padding: 14px 18px;
+  font-family: var(--font-body);
+  font-size: 0.92rem;
+  color: #1F242B;
+  outline: none;
+  transition: all 0.25s ease;
+  box-sizing: border-box;
+}
+
+.touch-input::placeholder,
+.touch-textarea::placeholder {
+  color: #9AA1AC;
+  font-weight: 400;
+}
+
+.touch-input:focus,
+.touch-textarea:focus {
+  background-color: #FFFFFF;
+  border-color: #BA8B68;
+  box-shadow: 0 0 0 3px rgba(186, 139, 104, 0.15);
+}
+
+.touch-textarea {
+  resize: vertical;
+  min-height: 130px;
+}
+
+/* Error validation messages */
+.field-error-msg {
+  display: none;
+  font-size: 0.76rem;
+  color: #DC2626;
+  margin-top: 4px;
+}
+
+.input-block.has-error .touch-input,
+.input-block.has-error .touch-textarea {
+  border-color: #DC2626;
+  background-color: #FFF5F5;
+}
+
+.input-block.has-error .field-error-msg {
+  display: block;
+}
+
+/* Warm Sand/Bronze CTA Button */
+.touch-submit-btn {
+  width: 100%;
+  background-color: #BA8B68; /* Exact bronze/tan tone from reference button */
+  color: #FFFFFF;
+  border: none;
+  border-radius: 3px;
+  padding: 16px 28px;
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  margin-top: 4px;
+}
+
+.touch-submit-btn:hover {
+  background-color: #A37452;
+  box-shadow: 0 8px 20px rgba(186, 139, 104, 0.35);
+  transform: translateY(-1px);
+}
+
+/* Success Banner */
+.form-success-banner {
+  display: none;
+  align-items: center;
+  gap: 12px;
+  background-color: #ECFDF5;
+  border: 1px solid #10B981;
+  color: #065F46;
+  padding: 14px 18px;
+  border-radius: 4px;
+  font-size: 0.88rem;
+  margin-top: 10px;
+}
+
+.form-success-banner.visible {
+  display: flex;
+}
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+  .contact-info-cards-section {
+    margin-top: -40px;
+  }
+  .contact-info-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .contact-split-grid {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+  .map-wrapper-card {
+    min-height: 380px;
+    height: 380px;
+  }
+}
+
+@media (max-width: 580px) {
+  .contact-hero-banner {
+    min-height: 300px;
+    padding: 120px 0 50px;
+  }
+  .form-row-2col {
+    grid-template-columns: 1fr;
+  }
+  .contact-info-card {
+    padding: 35px 20px;
+  }
+}
+
+/* ================= 4. MINIMALIST DARK LUXURY FOOTER (MATCHING USER REFERENCE DESIGN) ================= */
+.contact-site-footer {
+  background-color: #111315; /* Deep luxury obsidian black/charcoal background */
+  color: #8C929D;
+  position: relative;
+  overflow: hidden;
+  padding: 100px 0 0;
+  box-sizing: border-box;
+}
+
+.contact-footer-container {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+/* 4-Column Top Navigation Grid */
+.contact-footer-top-grid {
+  display: grid;
+  grid-template-columns: 1.6fr 1.1fr 1.1fr 1.4fr;
+  gap: 50px;
+  padding-bottom: 70px;
+  position: relative;
+  z-index: 2;
+}
+
+/* Brand Column */
+.c-footer-logo-link {
+  display: inline-block;
+  margin-bottom: 14px;
+  transition: opacity 0.2s ease;
+}
+
+.c-footer-logo-link:hover {
+  opacity: 0.85;
+}
+
+.c-footer-white-logo {
+  height: 72px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.c-footer-copyright {
+  font-size: 0.86rem;
+  color: #8C929D;
+  line-height: 1.6;
+  margin-bottom: 28px;
+}
+
+.c-footer-powered {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.82rem;
+  color: #8C929D;
+  letter-spacing: 0.3px;
+}
+
+.acorn-brand-link {
+  display: inline-flex;
+  align-items: center;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.acorn-brand-link:hover {
+  opacity: 0.8;
+  transform: translateY(-1px);
+}
+
+.acorn-logo-img {
+  height: 18px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+
+/* Nav & Legal Columns */
+.c-footer-heading {
+  font-family: var(--font-body);
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #FFFFFF;
+  margin-bottom: 20px;
+  letter-spacing: 0.2px;
+}
+
+.c-footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.c-footer-links li a {
+  font-size: 0.86rem;
+  color: #9AA0AA;
+  transition: color 0.2s ease;
+  display: inline-block;
+}
+
+.c-footer-links li a:hover {
+  color: #FFFFFF;
+}
+
+.c-footer-email-link {
+  color: #FFFFFF !important;
+  font-weight: 500;
+}
+
+.c-footer-phone-link {
+  color: #8C929D;
+  font-size: 0.84rem;
+}
+
+/* Bottom Massive Watermark ("Venkat Infra") */
+.contact-footer-watermark {
+  width: 100%;
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-end;
+  user-select: none;
+  pointer-events: none;
+  line-height: 0.78;
+  margin-top: 20px;
+  overflow: hidden;
+}
+
+.contact-footer-watermark span {
+  font-family: var(--font-body);
+  font-size: clamp(5rem, 16vw, 15rem);
+  font-weight: 900;
+  letter-spacing: -4px;
+  white-space: nowrap;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0.02) 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: rgba(255, 255, 255, 0.05);
+}
+
+/* Responsive Footer */
+@media (max-width: 900px) {
+  .contact-footer-top-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+  }
+}
+
+@media (max-width: 580px) {
+  .contact-site-footer {
+    padding-top: 60px;
+  }
+  .contact-footer-top-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+}

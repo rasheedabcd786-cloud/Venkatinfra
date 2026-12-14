@@ -1,0 +1,357 @@
+
+
+
+/* Page Hero Banner - Glassmorphic Hero Design */
+
+
+.about-hero-section {
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  background-image: url('../assets/images/abt-bg.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 140px 0 80px;
+  box-sizing: border-box;
+}
+
+.about-hero-container {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  width: 100%;
+}
+
+/* Glassmorphism Frosted Card */
+
+.about-glass-card {
+  width: 100%;
+  max-width: 480px;
+  background: rgba(255, 255, 255, 0.16);
+  backdrop-filter: blur(28px);
+  -webkit-backdrop-filter: blur(28px);
+  border-radius: 28px;
+  border: 1.5px solid rgba(255, 255, 255, 0.45);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.1), inset 0 0 0 1px rgba(255, 255, 255, 0.15);
+  padding: 56px 48px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  color: #FFFFFF;
+  margin-top: 20px;
+}
+
+.about-glass-title {
+  font-family: var(--font-body);
+  font-size: clamp(2.4rem, 4.2vw, 3.8rem);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: 0.5px;
+  color: #FFFFFF;
+  text-transform: uppercase;
+  margin-bottom: 24px;
+}
+
+.about-glass-desc {
+  font-family: var(--font-body);
+  font-size: 0.98rem;
+  line-height: 1.65;
+  color: rgba(255, 255, 255, 0.92);
+  margin-bottom: 36px;
+  max-width: 380px;
+}
+
+.about-glass-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 13px 34px;
+  border-radius: 9999px;
+  border: 1.5px solid rgba(255, 255, 255, 0.85);
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: #FFFFFF;
+  font-family: var(--font-body);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.about-glass-btn:hover {
+  background: #FFFFFF;
+  color: #1A1A1A;
+  border-color: #FFFFFF;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+@media (max-width: 768px) {
+  .about-hero-section {
+    min-height: auto;
+    padding: 130px 0 70px;
+  }
+
+  .about-glass-card {
+    max-width: 100%;
+    padding: 40px 28px;
+    border-radius: 22px;
+  }
+
+  .about-glass-title {
+    font-size: 2.3rem;
+  }
+
+  .about-glass-desc {
+    font-size: 0.9rem;
+    margin-bottom: 28px;
+  }
+}
+
+/* Secondary Story Split  */
+
+.about-story-section {
+  padding: 70px 0;
+  background-color: #FAFAFA;
+  border-top: 1px solid #ECECEC;
+  border-bottom: 1px solid #ECECEC;
+}
+
+.about-story-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.about-story-img-box {
+  border-radius: var(--border-radius-md);
+  overflow: hidden;
+  height: 500px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.about-story-img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+.about-story-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.about-story-content h2 {
+  font-family: var(--font-heading);
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  font-weight: 700;
+  color: #1A1A1A;
+  margin-bottom: 16px;
+}
+
+.about-story-content p {
+  font-size: 0.92rem;
+  color: var(--color-text-muted);
+  line-height: 1.8;
+  margin-bottom: 14px;
+}
+
+/* 4-Feature Blocks in Red  */
+
+.red-feature-section {
+  padding: 60px 0;
+  background-color: #FFFFFF;
+}
+
+.red-feature-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.red-feature-card {
+  background-color: var(--color-primary-red);
+  color: #FFFFFF;
+  padding: 28px 22px;
+  border-radius: var(--border-radius-sm);
+  text-align: center;
+  transition: var(--transition-smooth);
+}
+
+.red-feature-card:hover {
+  background-color: var(--color-red-dark);
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(211, 47, 47, 0.3);
+}
+
+.red-feature-card h3 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+  line-height: 1.3;
+}
+
+.red-feature-card p {
+  font-size: 0.82rem;
+  line-height: 1.6;
+  opacity: 0.92;
+}
+
+/* Visionary Leadership Section */
+.leadership-text-section {
+  padding: 80px 0;
+  background: #FFFFFF;
+  text-align: center;
+}
+
+.leadership-text-wrapper {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.leadership-text-wrapper h2 {
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 3.5vw, 2.8rem);
+  font-weight: 600;
+  color: #1A1A1A;
+  margin-bottom: 24px;
+}
+
+.leadership-text-wrapper p {
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+  line-height: 1.85;
+  margin-bottom: 16px;
+}
+
+/* Mission & Vision Section */
+.mission-vision-section {
+  position: relative;
+  padding: 100px 0;
+  background-color: var(--color-bg-cream, #FBFBFA);
+  color: var(--color-text-main, #333333);
+  overflow: hidden;
+}
+
+.mission-vision-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr 1fr;
+  gap: 30px;
+  align-items: center;
+}
+
+.mission-vision-card {
+  background: #FFFFFF;
+  border: 1px solid var(--color-border, #E8E8E6);
+  padding: 35px 28px;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.04);
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.mission-vision-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--color-primary-red, #D32F2F);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.08);
+}
+
+.mission-vision-center-img {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  height: 380px;
+}
+
+.mission-vision-center-img .center-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.mission-vision-center-img:hover .center-img {
+  transform: scale(1.04);
+}
+
+.red-pill-tag {
+  display: inline-block;
+  align-self: flex-start;
+  background-color: var(--color-primary-red, #D32F2F);
+  color: #FFFFFF;
+  padding: 6px 20px;
+  border-radius: 4px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.mission-vision-card p {
+  font-size: 0.95rem;
+  line-height: 1.8;
+  color: var(--color-text-muted, #555555);
+  margin: 0;
+ }
+
+/* Responsive */
+@media (max-width: 992px) {
+  .about-story-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+  .about-story-img-box {
+    height: 420px;
+  }
+  .red-feature-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .mission-vision-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .mission-vision-center-img {
+    order: -1;
+    height: 320px;
+  }
+}
+
+@media (max-width: 600px) {
+  .red-feature-section {
+    padding: 35px 0;
+  }
+
+  .red-feature-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .red-feature-card {
+    padding: 22px 18px;
+  }
+
+  .red-feature-card h3 {
+    font-size: 1.05rem;
+    margin-bottom: 8px;
+  }
+
+  .red-feature-card p {
+    font-size: 0.85rem;
+    line-height: 1.55;
+  }
+}
